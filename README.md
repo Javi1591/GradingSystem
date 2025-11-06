@@ -7,8 +7,8 @@ This project demonstrates nested conditional logic, `if-else` statements, `switc
 
 ## Description
 The program prompts the user to choose a grade conversion direction:  
-1️⃣ Numeric → Letter  
-2️⃣ Letter → Numeric  
+Numeric → Letter  
+Letter → Numeric  
 
 Depending on the selection, it performs the appropriate conversion and displays the result.  
 The application illustrates decision-making structures and validates user input through conditional checks.
